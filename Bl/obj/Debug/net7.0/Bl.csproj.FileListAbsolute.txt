@@ -1,0 +1,62 @@
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\bin\Debug\net7.0\Bl.deps.json
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\bin\Debug\net7.0\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\bin\Debug\net7.0\Bl.pdb
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\refint\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\Bl.pdb
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Server\Bl\obj\Debug\net7.0\ref\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\bin\Debug\net7.0\Bl.deps.json
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\bin\Debug\net7.0\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\bin\Debug\net7.0\Bl.pdb
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\refint\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.pdb
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\ref\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\bin\Debug\net7.0\Dal.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\bin\Debug\net7.0\Dal.pdb
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\NewProject\Project\Bl\obj\Debug\net7.0\Bl.csproj.CopyComplete
+J:\Project\Project\Bl\obj\Debug\net7.0\Bl.dll
+J:\Project\Project\Bl\obj\Debug\net7.0\refint\Bl.dll
+J:\Project\Project\Bl\obj\Debug\net7.0\Bl.pdb
+C:\Users\כהנא חנה\Desktop\Project\Bl\bin\Debug\net7.0\Bl.deps.json
+C:\Users\כהנא חנה\Desktop\Project\Bl\bin\Debug\net7.0\Bl.dll
+C:\Users\כהנא חנה\Desktop\Project\Bl\bin\Debug\net7.0\Bl.pdb
+C:\Users\כהנא חנה\Desktop\Project\Bl\bin\Debug\net7.0\Dal.dll
+C:\Users\כהנא חנה\Desktop\Project\Bl\bin\Debug\net7.0\Dal.pdb
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.csproj.CopyComplete
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.dll
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\refint\Bl.dll
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\Bl.pdb
+C:\Users\כהנא חנה\Desktop\Project\Bl\obj\Debug\net7.0\ref\Bl.dll
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.dll
+H:\C#\Project\Bl\obj\Debug\net7.0\refint\Bl.dll
+H:\C#\Project\Bl\obj\Debug\net7.0\Bl.pdb
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.csproj.AssemblyReference.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfoInputs.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.AssemblyInfo.cs
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.csproj.CoreCompileInputs.cache
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.sourcelink.json
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\refint\Bl.dll
+C:\Users\מממכ\Desktop\חני-לימודים\C#\Project\Bl\obj\Debug\net7.0\Bl.pdb
